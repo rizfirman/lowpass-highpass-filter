@@ -1,0 +1,13 @@
+# ignore this folder
+*.sdf
+Debug
+*.suo
+*.opensdf
+x64
+Release
+build
+ipch
+*.ipch
+*.DS_Store
+Builds
+JuceLibraryCode/modules
